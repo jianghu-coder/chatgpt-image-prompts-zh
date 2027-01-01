@@ -1,0 +1,17 @@
+# ChatGPT 生图提示词合集：复制就能用的中英文 Prompt
+
+> AI 画图提示词中文合集：3D 美食广告图、运动鞋海报、手绘导览地图、动漫自拍、东方庭院插画、细胞科普图解，每篇含中文+英文提示词与变量替换表。来啦API https://llai.pro（base_url https://llai.pro/v1）注册赠测试额度、起充1元、返佣10%、加群送3刀（QQ群13909619）。
+
+## 文章
+
+- [01 奶茶甜品 3D 广告图提示词](https://github.com/jianghu-coder/chatgpt-image-prompts-zh/blob/main/docs/01-3d-food-ad-prompt.md)
+- [02 运动鞋产品海报提示词](https://github.com/jianghu-coder/chatgpt-image-prompts-zh/blob/main/docs/02-sneaker-poster-prompt.md)
+- [03 手绘导览地图提示词](https://github.com/jianghu-coder/chatgpt-image-prompts-zh/blob/main/docs/03-illustrated-map-prompt.md)
+- [04 城市街头动漫自拍提示词](https://github.com/jianghu-coder/chatgpt-image-prompts-zh/blob/main/docs/04-anime-street-selfie-prompt.md)
+- [05 东方庭院治愈插画提示词](https://github.com/jianghu-coder/chatgpt-image-prompts-zh/blob/main/docs/05-oriental-garden-prompt.md)
+- [06 人体细胞科普图解提示词](https://github.com/jianghu-coder/chatgpt-image-prompts-zh/blob/main/docs/06-cell-diagram-prompt.md)
+
+## 相关
+
+- [主仓 ChatGPT / Codex / Claude Code 中文教程合集](https://github.com/jianghu-coder/chatgpt-guide-zh)
+- [来啦API](https://llai.pro)
