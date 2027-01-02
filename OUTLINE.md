@@ -1,12 +1,12 @@
 # chatgpt-image-prompts-zh 学习路径提纲（OUTLINE）
 
-> 与主仓 [chatgpt-guide-zh](https://github.com/jianghu-coder/chatgpt-guide-zh/blob/main/OUTLINE.md) 07 专题对应：主仓讲方法总览，本仓逐主题给可复制中英文 Prompt 模板，标题角度错开。模型口径 `gpt-6.3-astra`，API 地址 `llai.pro/v1`。状态：✅已发布｜🔄待迁移-源编号（sub2_doc ai生图提示词52主题）｜✍️待新写｜📸待实操截图（须补成图）。共 **62 篇**：✅6｜🔄49｜✍️3｜📸4。每篇统一结构：成图→中文 Prompt→英文 Prompt→词组拆解→变体改法→翻车修复。
+> 与主仓 [chatgpt-guide-zh](https://github.com/jianghu-coder/chatgpt-guide-zh/blob/main/OUTLINE.md) 07 专题对应：主仓讲方法总览，本仓逐主题给可复制中英文 Prompt 模板，标题角度错开。模型口径 `gpt-6.3-astra`，API 地址 `llai.pro/v1`。状态：✅已发布｜🔄待迁移-源编号（sub2_doc ai生图提示词52主题）｜✍️待新写｜📸待实操截图（须补成图）。共 **62 篇**：✅8｜🔄47｜✍️3｜📸4。每篇统一结构：成图→中文 Prompt→英文 Prompt→词组拆解→变体改法→翻车修复。
 
 ## A 方法入门（3篇）
 |序号|长尾标题|状态|一句话提纲＋待补|
 |---|---|---|---|
-|A1|[AI 生图提示词公式：主体+场景+光影+风格四段式](a-method/a1-ai.md)|🔄待迁移-csdn02|公式教学；待补：对照图|
-|A2|[生图风格词库：水彩/油画/赛博朋克/皮克斯怎么选词](a-method/a2-article.md)|🔄待迁移-csdn33|风格词表；待补：同题多风格图|
+|A1|[AI 生图提示词公式：主体+场景+光影+风格四段式](a-method/a1-ai.md)|✅已发布|公式教学；待补：对照图|
+|A2|[生图风格词库：水彩/油画/赛博朋克/皮克斯怎么选词](a-method/a2-article.md)|✅已发布|风格词表；待补：同题多风格图|
 |A3|[生图翻车修复手册：手、脸、文字崩坏怎么改 Prompt](a-method/a3-prompt.md)|🔄待迁移-csdn43a|修复法；待补：翻车对照图|
 
 ## B 主题模板（52篇）
