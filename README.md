@@ -12,6 +12,8 @@
 | 动漫 | [04 城市街头动漫自拍提示词](docs/04-anime-street-selfie-prompt.md) | 头像、社交配图 |
 | 插画 | [05 东方庭院治愈插画提示词](docs/05-oriental-garden-prompt.md) | 壁纸、绘本、封面 |
 | 科普 | [06 人体细胞科普图解提示词](docs/06-cell-diagram-prompt.md) | 教学课件、科普账号 |
+| 方法 | [A1 AI 生图提示词公式：主体+场景+光影+风格四段式](a-method/a1-ai.md) | 先学公式再套模板 ✅已发布 |
+| 方法 | [A2 生图风格词库：水彩/油画/赛博朋克/皮克斯怎么选词](a-method/a2-article.md) | 风格段选词对照 ✅已发布 |
 
 ## 通用公式（先记这个）
 
